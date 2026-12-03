@@ -6,8 +6,8 @@ maintainers:
     email: hello@ialejandro.rocks
     url: https://ialejandro.rocks
 name: ecr-token
-version: 1.0.191
-appVersion: awscli2.43.0-kubectl1.37.3
+version: 1.0.192
+appVersion: awscli2.43.2-kubectl1.37.3
 home: https://github.com/devops-ia/helm-charts/tree/main/charts/ecr-token
 keywords:
   - aws-ecr
