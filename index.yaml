@@ -544,6 +544,25 @@ entries:
     version: 1.0.0
   ecr-token:
   - apiVersion: v2
+    appVersion: awscli2.43.2-kubectl1.37.3
+    created: "2026-12-03T22:30:50.532070153Z"
+    description: A Helm chart to deploy cronjob to update Amazon ECR token
+    digest: 9408d05e340124f12f1a212e5ac75490354b13ff70a5ed6473f4923d431e74e9
+    home: https://github.com/devops-ia/helm-charts/tree/main/charts/ecr-token
+    keywords:
+    - aws-ecr
+    - ecr
+    - token
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: ecr-token
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-charts/releases/download/ecr-token-1.0.192/ecr-token-1.0.192.tgz
+    version: 1.0.192
+  - apiVersion: v2
     appVersion: awscli2.43.0-kubectl1.37.3
     created: "2026-12-02T19:13:19.820658173Z"
     description: A Helm chart to deploy cronjob to update Amazon ECR token
@@ -4223,4 +4242,4 @@ entries:
     urls:
     - https://github.com/devops-ia/helm-charts/releases/download/ssl-exporter-0.1.0/ssl-exporter-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T19:13:19.821158761Z"
+generated: "2026-12-03T22:30:50.533779905Z"
