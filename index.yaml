@@ -115,6 +115,27 @@ entries:
     version: 1.0.0
   bitbucket-bot:
   - apiVersion: v2
+    appVersion: v2.3.0
+    created: "2026-12-10T11:46:53.887403579Z"
+    description: A Helm chart to deploy Bitbucket Bot for Google Chats (Spaces)
+    digest: 2ed38559fafc71de58e09b40fdb81e3c7a3903996702a5b166370b2dcb5e5ed5
+    home: https://github.com/devops-ia/helm-charts/tree/main/charts/ecr-registry
+    keywords:
+    - bitbucket
+    - bitbucket-bot
+    - google-chat
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: bitbucket-bot
+    sources:
+    - https://github.com/devops-ia/bitbucket-bot
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-charts/releases/download/bitbucket-bot-1.0.7/bitbucket-bot-1.0.7.tgz
+    version: 1.0.7
+  - apiVersion: v2
     appVersion: v2.2.0
     created: "2026-10-28T02:47:40.190986595Z"
     description: A Helm chart to deploy Bitbucket Bot for Google Chats (Spaces)
@@ -543,6 +564,25 @@ entries:
     - https://github.com/devops-ia/helm-charts/releases/download/default-resources-1.0.0/default-resources-1.0.0.tgz
     version: 1.0.0
   ecr-token:
+  - apiVersion: v2
+    appVersion: awscli2.43.5-kubectl1.37.3
+    created: "2026-12-10T11:46:54.097604669Z"
+    description: A Helm chart to deploy cronjob to update Amazon ECR token
+    digest: a069407e5acf67eec1138bfcf98aa27b8f9c394e8966c1ee86cef1dd471ba5e7
+    home: https://github.com/devops-ia/helm-charts/tree/main/charts/ecr-token
+    keywords:
+    - aws-ecr
+    - ecr
+    - token
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: ecr-token
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-charts/releases/download/ecr-token-1.0.195/ecr-token-1.0.195.tgz
+    version: 1.0.195
   - apiVersion: v2
     appVersion: awscli2.43.4-kubectl1.37.3
     created: "2026-12-09T08:11:54.159530106Z"
@@ -4280,4 +4320,4 @@ entries:
     urls:
     - https://github.com/devops-ia/helm-charts/releases/download/ssl-exporter-0.1.0/ssl-exporter-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T08:11:54.160257351Z"
+generated: "2026-12-10T11:46:54.098035439Z"
