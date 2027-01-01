@@ -4,7 +4,7 @@ A Helm chart to deploy cronjob to update Amazon ECR token
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | ialejandro | <hello@ialejandro.rocks> | <https://ialejandro.rocks> |
 
