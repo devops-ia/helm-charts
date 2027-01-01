@@ -4,7 +4,7 @@ A Helm chart to configure Azure Managed Prometheus
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | amartingarcia | <adrianmg231189@gmail.com> | <https://github.com/devops-ia> |
 
