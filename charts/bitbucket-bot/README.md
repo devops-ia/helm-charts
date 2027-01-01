@@ -4,7 +4,7 @@ A Helm chart to deploy Bitbucket Bot for Google Chats (Spaces)
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | ialejandro | <hello@ialejandro.rocks> | <https://ialejandro.rocks> |
 

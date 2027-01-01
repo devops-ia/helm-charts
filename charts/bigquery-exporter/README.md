@@ -4,7 +4,7 @@ A Helm chart to deploy Bigquery Exporter
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | ialejandro | <hello@ialejandro.rocks> | <https://ialejandro.rocks> |
 
